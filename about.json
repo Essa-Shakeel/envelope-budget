@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Create envelopes with a monthly amount and log each spend against one",
+    "Every envelope shows spent, remaining and a progress bar",
+    "Overspent envelopes are flagged and shown as negative balances",
+    "Start new month with optional carry-forward of unspent and overspent balances",
+    "Saves everything in your browser, nothing is sent anywhere"
+  ],
+  "how": "Remaining money is `budget + carry - spent`. The bar fills as `spent / (budget + carry)`. Starting a new month with carry-forward sets each envelope's carry to its remaining balance, which is negative if it was overspent.",
+  "topics": ["envelope-budget", "budgeting", "personal-finance", "cash-flow"]
+}

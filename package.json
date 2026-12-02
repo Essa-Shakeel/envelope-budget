@@ -1,0 +1,14 @@
+{
+  "name": "envelope-budget",
+  "version": "1.0.0",
+  "description": "The cash-envelope method, digital. Log spending and watch each envelope empty.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/envelope-budget/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}
